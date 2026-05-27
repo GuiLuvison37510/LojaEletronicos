@@ -1,0 +1,8 @@
+models\Venda.class
+controllers\ProdutoController.class
+models\Produto.class
+com\mycompany\lojaeletronicos\LojaEletronicos.class
+models\Cliente.class
+resources\Entrada.class
+controllers\VendaController.class
+controllers\ClienteController.class
